@@ -1,0 +1,93 @@
+[
+  {
+    "step":"Load API key",
+    "status":"OK",
+    "seconds":0.3,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Create RiskModelsClient",
+    "status":"OK",
+    "seconds":0.1,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"API discovery",
+    "status":"OK",
+    "seconds":0.0,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"get_metrics('NVDA')",
+    "status":"OK",
+    "seconds":4.8,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"analyze() on a 50\/50 NVDA-ORCL portfolio",
+    "status":"OK",
+    "seconds":3.3,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"search_filers('berkshire hathaway')",
+    "status":"OK",
+    "seconds":0.9,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"search_filers('situational awareness')",
+    "status":"OK",
+    "seconds":0.6,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Berkshire by ERM3 layer (Conrad's example)",
+    "status":"OK",
+    "seconds":6.3,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Resolve Situational Awareness LP filer id",
+    "status":"OK",
+    "seconds":0.0,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Situational Awareness LP: fund vs ETF replica",
+    "status":"OK",
+    "seconds":5.5,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Berkshire: fund vs ETF replica (sanity check)",
+    "status":"OK",
+    "seconds":0.6,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP latest 13F holdings",
+    "status":"OK",
+    "seconds":3.8,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP: ETF hedge of the latest stock book (analyze)",
+    "status":"FAILED",
+    "seconds":0.0,
+    "error":"KeyError: 'need a ticker column and a value column to build portfolio weights'",
+    "traceback":"Traceback (most recent call last):\n  File \"\/tmp\/ipykernel_1629\/3729926627.py\", line 30, in run_step\n    out = fn(*args, **kwargs)\n  File \"\/tmp\/ipykernel_1629\/554867994.py\", line 35, in etf_hedge_of_book\n    raise KeyError(\"need a ticker column and a value column to build portfolio weights\")\nKeyError: 'need a ticker column and a value column to build portfolio weights'\n"
+  }
+]
