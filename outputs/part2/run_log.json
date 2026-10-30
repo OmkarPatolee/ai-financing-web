@@ -1,0 +1,93 @@
+[
+  {
+    "step":"Load API key",
+    "status":"OK",
+    "seconds":5.4,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Create RiskModelsClient",
+    "status":"OK",
+    "seconds":5.1,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP: quarter diagnostics",
+    "status":"OK",
+    "seconds":8.0,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Berkshire: quarter diagnostics",
+    "status":"OK",
+    "seconds":6.2,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP: every 13F book",
+    "status":"OK",
+    "seconds":33.0,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Berkshire: recent 13F books",
+    "status":"OK",
+    "seconds":26.6,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP: 13F filings from SEC EDGAR",
+    "status":"OK",
+    "seconds":5.0,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Daily decomposition per stock",
+    "status":"FAILED",
+    "seconds":176.1,
+    "error":"KeyError: 'cannot find gross \/ ETF-factor columns in get_returns_decomposition output: []'",
+    "traceback":"Traceback (most recent call last):\n  File \"\/tmp\/ipykernel_762\/2438520712.py\", line 35, in run_step\n    out = fn(*args, **kwargs)\n  File \"\/tmp\/ipykernel_762\/2769015652.py\", line 44, in build_panel\n    raise KeyError(f\"cannot find gross \/ ETF-factor columns in get_returns_decomposition output: {list(raw.columns)}\")\nKeyError: 'cannot find gross \/ ETF-factor columns in get_returns_decomposition output: []'\n"
+  },
+  {
+    "step":"Berkshire: daily rebuild vs API (method check)",
+    "status":"FAILED",
+    "seconds":0.0,
+    "error":"RuntimeError: daily panel is not available; see the earlier step that failed.",
+    "traceback":"Traceback (most recent call last):\n  File \"\/tmp\/ipykernel_762\/2438520712.py\", line 35, in run_step\n    out = fn(*args, **kwargs)\n  File \"\/tmp\/ipykernel_762\/767740411.py\", line 117, in rebuild_berkshire\n    books, wide = need(BRK_BOOKS, \"Berkshire books\"), need(PANEL, \"daily panel\")[\"wide\"]\n                                                      ~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"\/tmp\/ipykernel_762\/2438520712.py\", line 48, in need\n    raise RuntimeError(f\"{what} is not available; see the earlier step that failed.\")\nRuntimeError: daily panel is not available; see the earlier step that failed.\n"
+  },
+  {
+    "step":"SA LP: daily fund vs ETF replica, both clocks",
+    "status":"FAILED",
+    "seconds":0.0,
+    "error":"RuntimeError: daily panel is not available; see the earlier step that failed.",
+    "traceback":"Traceback (most recent call last):\n  File \"\/tmp\/ipykernel_762\/2438520712.py\", line 35, in run_step\n    out = fn(*args, **kwargs)\n  File \"\/tmp\/ipykernel_762\/767740411.py\", line 136, in rebuild_sa\n    books, wide = need(SA_BOOKS, \"SA LP books\"), need(PANEL, \"daily panel\")[\"wide\"]\n                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"\/tmp\/ipykernel_762\/2438520712.py\", line 48, in need\n    raise RuntimeError(f\"{what} is not available; see the earlier step that failed.\")\nRuntimeError: daily panel is not available; see the earlier step that failed.\n"
+  },
+  {
+    "step":"ERM3 universe metadata (search_tickers)",
+    "status":"OK",
+    "seconds":3.9,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"SA LP positioning by ERM3 sector \/ subsector",
+    "status":"OK",
+    "seconds":189.4,
+    "error":"",
+    "traceback":null
+  },
+  {
+    "step":"Problems log and Monday notes",
+    "status":"OK",
+    "seconds":0.0,
+    "error":"",
+    "traceback":null
+  }
+]
