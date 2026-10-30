@@ -1,0 +1,86 @@
+[
+  {
+    "step":"Load API key",
+    "status":"OK",
+    "seconds":1.8,
+    "error":""
+  },
+  {
+    "step":"Create RiskModelsClient",
+    "status":"OK",
+    "seconds":1.2,
+    "error":""
+  },
+  {
+    "step":"SA LP: portfolio rows",
+    "status":"OK",
+    "seconds":4.0,
+    "error":""
+  },
+  {
+    "step":"Berkshire: portfolio rows",
+    "status":"OK",
+    "seconds":3.2,
+    "error":""
+  },
+  {
+    "step":"SA LP: every 13F book",
+    "status":"OK",
+    "seconds":19.5,
+    "error":""
+  },
+  {
+    "step":"Berkshire: recent 13F books",
+    "status":"OK",
+    "seconds":19.0,
+    "error":""
+  },
+  {
+    "step":"SA LP: EDGAR filings reconciled with the API",
+    "status":"OK",
+    "seconds":6.8,
+    "error":""
+  },
+  {
+    "step":"Daily decomposition per stock",
+    "status":"OK",
+    "seconds":301.5,
+    "error":""
+  },
+  {
+    "step":"Berkshire: daily rebuild vs API (method check)",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  },
+  {
+    "step":"SA LP: daily fund vs ETF replica, both clocks",
+    "status":"OK",
+    "seconds":0.3,
+    "error":""
+  },
+  {
+    "step":"Chart: report-date clock with option notional",
+    "status":"OK",
+    "seconds":1.0,
+    "error":""
+  },
+  {
+    "step":"Chart: filing-date clock",
+    "status":"OK",
+    "seconds":0.6,
+    "error":""
+  },
+  {
+    "step":"Curated data problems",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Findings",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  }
+]
