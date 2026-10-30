@@ -1,0 +1,50 @@
+[
+  {
+    "step":"Load the workbook",
+    "status":"OK",
+    "seconds":0.9,
+    "error":""
+  },
+  {
+    "step":"SEC facts and filing lists",
+    "status":"OK",
+    "seconds":8.9,
+    "error":""
+  },
+  {
+    "step":"Latest filed values",
+    "status":"OK",
+    "seconds":1.4,
+    "error":""
+  },
+  {
+    "step":"On-balance-sheet summary",
+    "status":"OK",
+    "seconds":1.4,
+    "error":""
+  },
+  {
+    "step":"Quotes from the latest 10-Q and 10-K",
+    "status":"OK",
+    "seconds":16.5,
+    "error":""
+  },
+  {
+    "step":"Verify each workbook row",
+    "status":"OK",
+    "seconds":0.5,
+    "error":""
+  },
+  {
+    "step":"Excel output",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  },
+  {
+    "step":"Findings",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  }
+]
