@@ -1,0 +1,41 @@
+deal_id,status_v2,corporate_hits,party_filings_in_top_hits,fund_holding_reports,example_holders
+D01,verified: party filing,1,0,4068,"Aristotle Funds Series Trust; BlackRock ETF Trust II; BlackRock Funds II; BlackRock Funds V; BlackRock Variable Series Funds II, Inc.; Brighthouse Funds Trust I"
+D02,mentioned only in third-party filings,2,0,0,
+D03,held by funds (N-PORT); no party filing found,1,0,4686,"Calvert Fund; Calvert Management Series; Calvert Social Investment Fund; Calvert Variable Series, Inc.; Core Bond Portfolio; Eaton Vance Mutual Funds Trust"
+D04,held by funds (N-PORT); no party filing found,0,0,12,Franklin Lexington Private Markets Fund; Meketa Infrastructure Fund
+D05,unverified,0,0,0,
+D06,unverified,0,0,0,
+D07,unverified,0,0,0,
+D08,mentioned only in third-party filings,2,0,0,
+D09,verified: party filing,0,0,0,
+D10,mentioned only in third-party filings,6,0,0,
+D11,mentioned only in third-party filings,13,0,0,
+D12,mentioned only in third-party filings,1,0,0,
+D13,mentioned only in third-party filings,11,0,0,
+D14,verified: party filing,17,5,0,
+D15,verified: party filing,2,2,0,
+D16,verified: party filing,24,2,0,
+D17,verified: party filing,3,2,2298,CALAMOS CONVERTIBLE & HIGH INCOME FUND; CALAMOS CONVERTIBLE OPPORTUNITIES & INCOME FUND; CALAMOS GLOBAL TOTAL RETURN FUND; CALAMOS STRATEGIC TOTAL RETURN FUND; CANTOR FITZGERALD INFRASTRUCTURE FUND; Calamos Dynamic Convertible & Income Fund
+D18,verified: party filing,14,3,252,Franklin BSP Lending Fund; LEGG MASON PARTNERS INCOME TRUST; LEGG MASON PARTNERS VARIABLE INCOME TRUST; WESTERN ASSET FUNDS INC; WESTERN ASSET GLOBAL CORPORATE OPPORTUNITY FUND INC.; WESTERN ASSET GLOBAL HIGH INCOME FUND INC.
+D19,verified: party filing,2,2,0,
+D20,verified: party filing,2,2,5052,BlackRock Funds IV; Capital Group Fixed Income ETF Trust; Carlyle Tactical Private Credit Fund; Columbia Funds Series Trust II; FIDELITY COVINGTON TRUST; FINANCIAL INVESTORS TRUST
+D21,mentioned only in third-party filings,2,0,0,
+D22,unverified (no search phrase),0,0,0,
+D23,unverified (no search phrase),0,0,0,
+D24,unverified (no search phrase),0,0,0,
+D25,unverified (no search phrase),0,0,0,
+D26,mentioned only in third-party filings,3,0,0,
+D27,verified: party filing,10,1,0,
+D28,unverified (no search phrase),0,0,0,
+D29,unverified (no search phrase),0,0,0,
+D30,mentioned only in third-party filings,2,0,0,
+D31,mentioned only in third-party filings,1,0,0,
+D32,unverified (no search phrase),0,0,0,
+D33,unverified,0,0,0,
+D34,unverified (no search phrase),0,0,0,
+D35,mentioned only in third-party filings,18,0,0,
+D36,verified: party filing,0,0,0,
+D37,verified: party filing,0,0,0,
+D38,unverified (no search phrase),0,0,0,
+D39,verified: party filing,0,0,0,
+D40,verified: party filing,15,7,0,

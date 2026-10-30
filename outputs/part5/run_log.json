@@ -1,0 +1,56 @@
+[
+  {
+    "step":"Load taxonomy v1",
+    "status":"OK",
+    "seconds":2.5,
+    "error":""
+  },
+  {
+    "step":"Taxonomy v1.1 updates",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Deal evidence v2",
+    "status":"OK",
+    "seconds":21.6,
+    "error":""
+  },
+  {
+    "step":"Daily ERM3 data",
+    "status":"OK",
+    "seconds":288.8,
+    "error":""
+  },
+  {
+    "step":"Stress metrics and stressed deals",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  },
+  {
+    "step":"Co-movement vs placebo",
+    "status":"OK",
+    "seconds":8.6,
+    "error":""
+  },
+  {
+    "step":"Dependency on AI-lab spending",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Charts",
+    "status":"OK",
+    "seconds":4.1,
+    "error":""
+  },
+  {
+    "step":"Daily file, Excel outputs and findings",
+    "status":"OK",
+    "seconds":0.3,
+    "error":""
+  }
+]

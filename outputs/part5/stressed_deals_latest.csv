@@ -1,0 +1,21 @@
+deal_id,name,size_bn,stressed_obligors
+D03,"Vantage data-center loans for Oracle (Texas, Wisconsin)",38.0,ORCL
+D04,"Project Jupiter loans (Dona Ana County, New Mexico)",18.0,ORCL
+D05,Stargate Abilene construction loans,,ORCL
+D06,TeraWulf Lake Mariner senior secured notes,3.2,WULF
+D07,Cipher Mining Barber Lake lease and notes,,CIFR
+D08,Cipher Mining lease to AWS,5.5,CIFR
+D09,"Hut 8 River Bend lease (Fluidstack, Anthropic)",7.0,HUT
+D10,IREN GPU cloud contract with Microsoft,9.7,IREN
+D11,Nebius GPU capacity agreement with Microsoft,17.4,NBIS
+D14,CoreWeave contracts with OpenAI,22.4,CRWV
+D15,CoreWeave contract with Meta,14.2,CRWV
+D16,NVIDIA capacity agreement with CoreWeave,6.3,CRWV
+D17,CoreWeave GPU-backed delayed draw term loans,,CRWV
+D18,CoreWeave senior notes,3.75,CRWV
+D19,Applied Digital Polaris Forge 1 leases to CoreWeave,,"APLD, CRWV"
+D20,Galaxy Helios project financing (CoreWeave lease),1.4,"CRWV, GLXY"
+D23,Oracle senior notes,18.0,ORCL
+D29,Oracle compute contract with OpenAI (reported),300.0,ORCL
+D39,Broadcom backstop of a customer's AI-rack leases,29.0,AVGO
+D40,Core Scientific data-center leases to CoreWeave,8.17,"CORZ, CRWV"
