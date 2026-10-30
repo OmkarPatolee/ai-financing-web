@@ -1,0 +1,50 @@
+[
+  {
+    "step":"ERM3 classification and SA LP holdings",
+    "status":"OK",
+    "seconds":216.4,
+    "error":""
+  },
+  {
+    "step":"Daily ERM3 data",
+    "status":"OK",
+    "seconds":382.4,
+    "error":""
+  },
+  {
+    "step":"Stage test vs placebo",
+    "status":"OK",
+    "seconds":26.0,
+    "error":""
+  },
+  {
+    "step":"Stage R-squared by quarter",
+    "status":"OK",
+    "seconds":0.9,
+    "error":""
+  },
+  {
+    "step":"Stage factor returns and correlations",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"SA LP overlay",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Charts",
+    "status":"OK",
+    "seconds":3.3,
+    "error":""
+  },
+  {
+    "step":"Excel output and findings",
+    "status":"OK",
+    "seconds":0.5,
+    "error":""
+  }
+]
