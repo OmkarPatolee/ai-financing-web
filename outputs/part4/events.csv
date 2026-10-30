@@ -1,0 +1,9 @@
+date,deal_id,entity_id,event_type,description,source
+2025-12-31,D01,META,DISCLOSURE,Venture maximum exposure to loss $45.95B; RVG aggregate threshold about $28B; leases not yet commenced about $103.77B,Meta 10-K FY2025 (Part 3 evidence)
+2026-04,D04,ORCL,DELAY,Force-majeure delay at Oracle's New Mexico site,"weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis"
+2026-07,,ORCL,DOWNGRADE,S&P downgrade leaves Oracle one notch above junk,"research draft for Conrad (Sep 21, 2026), citing company filings and Reuters"
+2026-09-18,D04,ORCL,SPREAD_MOVE,About $18B of Project Jupiter loans quoted around 89-91 cents,"research draft for Conrad (Sep 21, 2026), citing company filings and Reuters"
+2026-09-30,D36,GOOGL,DISCLOSURE,Leases not yet commenced $130.5B; guarantees up to $16.2B; Blackstone venture backstops,"Alphabet 10-Q, quarter ended Sep 30, 2026 (Part 3 evidence)"
+2026-07-26,D38,NVDA,DISCLOSURE,"Guarantee obligations maximum exposure $108.5B (XBRL); equity investments $99B, commitments $25B","NVIDIA 10-Q, quarter ended Jul 26, 2026 (Part 3 evidence)"
+2026-10,D12,MSFT,WITHDRAWAL,Microsoft pulled out of Nscale's Loughton (Essex) site after power delays,"weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis"
+2026-10,D18,CRWV,SPREAD_MOVE,CoreWeave high-yield bonds yielded about 15%,"weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis"

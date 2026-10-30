@@ -1,0 +1,50 @@
+[
+  {
+    "step":"Public companies: CIKs, filings, balance-sheet snapshot",
+    "status":"OK",
+    "seconds":12.8,
+    "error":""
+  },
+  {
+    "step":"Deal evidence from SEC full-text search",
+    "status":"OK",
+    "seconds":15.9,
+    "error":""
+  },
+  {
+    "step":"Disclosure windows over time",
+    "status":"OK",
+    "seconds":3.3,
+    "error":""
+  },
+  {
+    "step":"ERM3 mapping (RiskModels)",
+    "status":"OK",
+    "seconds":89.5,
+    "error":""
+  },
+  {
+    "step":"AI-trade map",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Network chart",
+    "status":"OK",
+    "seconds":0.8,
+    "error":""
+  },
+  {
+    "step":"Obsidian vault",
+    "status":"OK",
+    "seconds":0.2,
+    "error":""
+  },
+  {
+    "step":"Excel output and findings",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  }
+]

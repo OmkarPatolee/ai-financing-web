@@ -1,0 +1,47 @@
+entity_id,name,type,listed,ticker,cik
+META,Meta Platforms,HYPERSCALER,True,META,1326801.0
+MSFT,Microsoft,HYPERSCALER,True,MSFT,789019.0
+AMZN,Amazon,HYPERSCALER,True,AMZN,1018724.0
+GOOGL,Alphabet,HYPERSCALER,True,GOOGL,1652044.0
+ORCL,Oracle,HYPERSCALER,True,ORCL,1341439.0
+NVDA,NVIDIA,CHIP,True,NVDA,1045810.0
+AMD,AMD,CHIP,True,AMD,2488.0
+AVGO,Broadcom,CHIP,True,AVGO,1730168.0
+CRWV,CoreWeave,NEOCLOUD,True,CRWV,1769628.0
+NBIS,Nebius,NEOCLOUD,True,NBIS,1513845.0
+LAMBDA,Lambda,NEOCLOUD,False,,
+NSCALE,Nscale,NEOCLOUD,False,,
+FLUIDSTACK,Fluidstack,NEOCLOUD,False,,
+CRUSOE,Crusoe,DC_DEVELOPER,False,,
+IREN,IREN,AI_HOST,True,IREN,1878848.0
+APLD,Applied Digital,AI_HOST,True,APLD,1144879.0
+WULF,TeraWulf,AI_HOST,True,WULF,1083301.0
+CIFR,Cipher Mining,AI_HOST,True,CIFR,1819989.0
+HUT,Hut 8,AI_HOST,True,HUT,1964789.0
+CORZ,Core Scientific,AI_HOST,True,CORZ,1839341.0
+GLXY,Galaxy Digital,AI_HOST,True,GLXY,1859392.0
+OPENAI,OpenAI,AI_LAB,False,,
+ANTHROPIC,Anthropic,AI_LAB,False,,
+XAI,xAI,AI_LAB,False,,
+VANTAGE,Vantage Data Centers,DC_DEVELOPER,False,,
+STACK,STACK Infrastructure,DC_DEVELOPER,False,,
+BORDERPLEX,BorderPlex Digital Assets,DC_DEVELOPER,False,,
+BEIGNET,Beignet Investor LLC (Hyperion venture),SPV,False,,
+ELPASO_JV,Meta El Paso data-center venture,SPV,False,,
+XAI_GPU_SPV,xAI GPU financing vehicle,SPV,False,,
+GOOG_BX_JV,Alphabet-Blackstone data-center and energy venture,SPV,False,,
+CRUX_AI,Crux AI (Alphabet equity-method joint venture),SPV,False,,
+OWL,Blue Owl Capital,SPONSOR,True,OWL,1823945.0
+BX,Blackstone,SPONSOR,True,BX,1393818.0
+BLK,BlackRock,SPONSOR,True,BLK,2012383.0
+BAM,Brookfield Asset Management,SPONSOR,True,BAM,1937926.0
+APO,Apollo Global Management,SPONSOR,True,APO,1858681.0
+KKR,KKR,SPONSOR,True,KKR,1404912.0
+PDI,Primary Digital Infrastructure,SPONSOR,False,,
+MACQUARIE,Macquarie Asset Management,SPONSOR,False,,
+JPM,JPMorgan Chase,LENDER,True,JPM,19617.0
+MUFG,MUFG,LENDER,True,MUFG,67088.0
+MS,Morgan Stanley,LENDER,True,MS,895421.0
+GS,Goldman Sachs,LENDER,True,GS,886982.0
+PIMCO,PIMCO,INVESTOR,False,,
+DELL,Dell Technologies,HARDWARE,True,DELL,1571996.0

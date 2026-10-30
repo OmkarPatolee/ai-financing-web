@@ -1,0 +1,39 @@
+deal_id,name,bucket,size_bn,announced,use_of_proceeds,source,search,status
+D01,Hyperion data-center venture bonds (Beignet Investor),PRIVATE_144A,27.3,2025-10,"Hyperion campus, Richland Parish, Louisiana","public reporting, to verify against filings; Meta 10-K FY2025 (venture exposure $45.95B)","""Beignet Investor"" | ""Hyperion"" ""Blue Owl""",filing evidence found
+D02,Meta El Paso data-center venture,PROJECT_LOAN,12.5,2026,El Paso campus; leases start 2029,"research draft for Conrad (Sep 21, 2026), citing company filings and Reuters","""El Paso"" ""Meta Platforms"" ""residual value""",filing evidence found
+D03,"Vantage data-center loans for Oracle (Texas, Wisconsin)",PROJECT_LOAN,38.0,2025,Campuses leased to Oracle for OpenAI,"public reporting, to verify against filings","""Vantage Data Centers"" ""Oracle""",filing evidence found
+D04,"Project Jupiter loans (Dona Ana County, New Mexico)",PROJECT_LOAN,18.0,2025,Campus leased to Oracle,"research draft for Conrad (Sep 21, 2026), citing company filings and Reuters; weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis","""Project Jupiter""",filing evidence found
+D05,Stargate Abilene construction loans,PROJECT_LOAN,,2025,"Abilene, Texas campus for Oracle and OpenAI","public reporting, to verify against filings","""Abilene"" ""Crusoe""",filing evidence found
+D06,TeraWulf Lake Mariner senior secured notes,HIGH_YIELD,3.2,2025-10,Lake Mariner campus leased to Fluidstack,"public reporting, to verify against filings","""Lake Mariner"" ""Fluidstack""",filing evidence found
+D07,Cipher Mining Barber Lake lease and notes,HIGH_YIELD,,2025,Barber Lake campus leased to Fluidstack,"public reporting, to verify against filings","""Barber Lake"" ""Fluidstack""",filing evidence found
+D08,Cipher Mining lease to AWS,CONTRACT,5.5,2025-11,15-year data-center lease,"public reporting, to verify against filings","""Cipher"" ""Amazon Web Services"" lease",filing evidence found
+D09,"Hut 8 River Bend lease (Fluidstack, Anthropic)",CONTRACT,,2025-12,"River Bend campus, Louisiana","public reporting, to verify against filings","""River Bend"" ""Fluidstack""",filing evidence found
+D10,IREN GPU cloud contract with Microsoft,CONTRACT,9.7,2025-11,GPU cloud capacity; Dell servers,"public reporting, to verify against filings","""IREN"" ""Microsoft"" GPU",filing evidence found
+D11,Nebius GPU capacity agreement with Microsoft,CONTRACT,17.4,2025-09,"GPU capacity, New Jersey","public reporting, to verify against filings","""Nebius"" ""Microsoft""",filing evidence found
+D12,Nscale data-center agreements with Microsoft,CONTRACT,,2025-10,"UK, Norway and Texas sites","public reporting, to verify against filings; weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis","""Nscale"" ""Microsoft""",filing evidence found
+D13,Lambda agreement with Microsoft,CONTRACT,,2025-11,GPU infrastructure,"public reporting, to verify against filings","""Lambda"" ""Microsoft"" GPU",filing evidence found
+D14,CoreWeave contracts with OpenAI,CONTRACT,22.4,2025,GPU cloud capacity,"public reporting, to verify against filings","""CoreWeave"" ""OpenAI""",filing evidence found
+D15,CoreWeave contract with Meta,CONTRACT,14.2,2025-09,GPU cloud capacity,"public reporting, to verify against filings","""CoreWeave"" ""Meta Platforms""",filing evidence found
+D16,NVIDIA capacity agreement with CoreWeave,CONTRACT,6.3,2025-09,NVIDIA buys unused CoreWeave capacity,"public reporting, to verify against filings","""CoreWeave"" ""NVIDIA"" capacity",filing evidence found
+D17,CoreWeave GPU-backed delayed draw term loans,GPU_ABF,,2024-2025,GPU purchases,"public reporting, to verify against filings","""CoreWeave"" ""delayed draw term loan""",filing evidence found
+D18,CoreWeave senior notes,HIGH_YIELD,3.75,2025,General corporate and capex,"public reporting, to verify against filings; weekly briefing, Blaine Rollins (Oct 20, 2026), citing Bloomberg / SemiAnalysis","""CoreWeave"" ""senior notes""",filing evidence found
+D19,Applied Digital Polaris Forge 1 leases to CoreWeave,CONTRACT,,2025,"Ellendale, North Dakota campus","public reporting, to verify against filings","""Polaris Forge""",filing evidence found
+D20,Galaxy Helios project financing (CoreWeave lease),PROJECT_LOAN,1.4,2025-08,"Helios campus, Texas","public reporting, to verify against filings","""Helios"" ""CoreWeave""",filing evidence found
+D21,xAI GPU financing vehicle (NVIDIA GB200s),CHIP_SPV,5.4,2026,GPUs leased to xAI,press coverage of Michael Burry's posts (2026),"""xAI"" GPU lease",filing evidence found
+D22,Meta senior notes,CORP_BOND,30.0,2025-10,General corporate purposes,"public reporting, to verify against filings",,seed (no search phrase)
+D23,Oracle senior notes,CORP_BOND,18.0,2025-09,General corporate purposes,"public reporting, to verify against filings",,seed (no search phrase)
+D24,Alphabet senior notes (USD and EUR),CORP_BOND,25.0,2025-11,General corporate purposes,"public reporting, to verify against filings",,seed (no search phrase)
+D25,Amazon senior notes,CORP_BOND,15.0,2025-11,General corporate purposes,"public reporting, to verify against filings",,seed (no search phrase)
+D26,NVIDIA investment in OpenAI and systems deployment (up to $100B),EQUITY,100.0,2025-09,10 GW of NVIDIA systems,"public reporting, to verify against filings","""NVIDIA"" ""OpenAI"" ""letter of intent""",filing evidence found
+D27,AMD 6 GW agreement with OpenAI (with warrants),CONTRACT,,2025-10,AMD GPUs; warrants for up to 160M AMD shares,"public reporting, to verify against filings","""OpenAI"" ""warrant"" ""Advanced Micro Devices""",filing evidence found
+D28,Broadcom 10 GW custom accelerator agreement with OpenAI,CONTRACT,,2025-10,Custom accelerators,"public reporting, to verify against filings",,seed (no search phrase)
+D29,Oracle compute contract with OpenAI (reported),CONTRACT,300.0,2025-09,Cloud capacity,"public reporting, to verify against filings",,seed (no search phrase)
+D30,OpenAI incremental Azure commitment,CONTRACT,250.0,2025-10,Azure capacity,"public reporting, to verify against filings","""OpenAI"" ""Azure"" ""$250 billion""",filing evidence found
+D31,OpenAI agreement with AWS,CONTRACT,38.0,2025-11,AWS capacity,"public reporting, to verify against filings","""OpenAI"" ""Amazon Web Services"" ""$38 billion""",filing evidence found
+D32,Anthropic TPU agreement with Google,CONTRACT,,2025-10,Up to 1M TPUs,"public reporting, to verify against filings",,seed (no search phrase)
+D33,"Anthropic, Microsoft and NVIDIA partnership",CONTRACT,30.0,2025-11,$30B Azure commitment; investment up to $15B,"public reporting, to verify against filings","""Anthropic"" ""Azure"" ""$30 billion""",filing evidence found
+D34,Anthropic data centers with Fluidstack,CONTRACT,50.0,2025-11,Texas and New York sites,"public reporting, to verify against filings",,seed (no search phrase)
+D35,Amazon investment in Anthropic,EQUITY,8.0,2024,Equity investment; Project Rainier,"public reporting, to verify against filings","""Anthropic"" ""Amazon"" investment",filing evidence found
+D36,Alphabet-Blackstone data-center and energy venture,PROJECT_LOAN,,2026,Blackstone up to $5.0B capital; Alphabet backstops,"Alphabet 10-Q, quarter ended Sep 30, 2026 (Part 3 evidence)","""Blackstone"" ""backstops"" ""Alphabet""",filing evidence found
+D37,Crux AI commercial agreement with Alphabet,CONTRACT,16.8,2026,Revenue backlog with an Alphabet equity-method JV,"Alphabet 10-Q, quarter ended Sep 30, 2026 (Part 3 evidence)","""Crux AI""",filing evidence found
+D38,NVIDIA compute-financing platforms with six asset managers,CHIP_SPV,,2026,Platforms financing NVIDIA compute,press coverage of Michael Burry's posts (2026),,seed (no search phrase)
