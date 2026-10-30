@@ -2,6 +2,46 @@
 
 Completed items, newest first. Each entry gives the date, what was done, the evidence and the result.
 
+## 2026-10-30
+
+- **B-28 · Part 8 run: the daily tracker, v1** (data through Oct 28). All 8 steps passed; 201 API calls.
+  Result:
+  - Taxonomy v1.2: 51 entities, 45 deals, 130 links. New: NVIDIA's $105B guarantee for an OpenAI affiliate's leases at SB Energy's PORTS campus (4.25 GW), its $36B of AI-cloud agreements, $20B of third-party data-center leases and $3.5B of AI-cloud guarantees, and AMD's $4.1B of lease guarantees. 31 of 45 deals are now confirmed in a party's own filing.
+  - Value-chain map v2: 69 companies in 14 stages. ERM3 files 6 of the 8 AI-contracted hosts under IYG (financials), the GPU clouds under IGV (software), three memory names under RSPT and Babcock & Wilcox under XHB (homebuilders).
+  - Stock-specific returns, last 20 trading days: bitcoin miners −31%, GPU clouds −24%, AI-contracted hosts −23%; hyperscalers −3%, GPUs −1%.
+  - 39 of 69 companies under stress; $502B of deals have a stressed obligor (peak about $940B in July 2026).
+  - AI co-movement 0.17 against at most 0.04 for random baskets (peak 0.22 on Oct 2).
+  - 13F, June 30 books, share in AI stages: SA LP 90%, Altimeter 78%, Tiger Global 70%, Coatue 68%, Whale Rock 48%, D1 2%.
+  Evidence: `notebooks/Part8_Daily_tracker.ipynb`; `outputs/part8/` (`dashboard_2026-10-28.html`, `tracker_2026-10-28.json`, `tracker.xlsx`, `taxonomy_v1_2.xlsx`, `value_chain_map_v2.csv`).
+  First versions of B-20 (daily file), B-21 (13F overlays) and B-22 (dashboard); the Dagster and Next.js versions stay in the backlog.
+
+## 2026-10-29
+
+- **B-27 · Part 7 run: AI value-chain stages as factors inside ERM3 residuals.**
+  Result: how much of a company's stock-specific return the rest of its stage explains (random baskets: 0.03 at most): data-center hosts 0.52, GPU clouds 0.50, semiconductor equipment 0.43, memory 0.42, power and cooling 0.34; GPUs 0.01 and hyperscalers 0.00, whose shared moves are already in ERM3's ETFs. The factor is strengthening: 0.18 in Q3 2025, 0.37 in Q3 2026. Hosts form their own group (0.52) more than they track bitcoin (0.21) or the GPU clouds (0.14). Stage returns since Jan 2025: memory +600%, power +82%, networking +71%, GPU clouds +63%, hosts +8%, hyperscalers +2%. Private-credit managers are −45% but uncorrelated day to day with every AI stage. SA LP: 56% of the June book is memory; stage factors explain 83% of its stock-specific variance (89% over the last six months).
+  Evidence: `notebooks/Part7_AI_value_chain_classification.ipynb`, `outputs/part7/`.
+- **B-26 · Part 6b run: economic leverage and WACC, fixed.**
+  Result: Oracle's additional lease commitments $248B, $261B, $260B and $288B (Nov 2025 to Aug 2026). Base case, Debt/EBITDA reported vs economic: Oracle 3.9x vs 10.1x (synthetic rating A vs B−, CCC in the severe case), Meta 0.8x vs 3.4x (AAA vs AA), Microsoft 0.5x vs 1.9x, Amazon 0.9x vs 2.1x, Alphabet 0.7x vs 1.3x, NVIDIA 0.2x vs 0.2x. WACC changes by +104 bp for Oracle and −5 to −24 bp for the others. NVIDIA's $108.5B guarantee is $105.0B for SB Energy (OpenAI) plus $3.5B for AI-cloud partners. `get_fundamentals` has its own WACC: 8.2–9.2% for Microsoft, Meta, Amazon and Alphabet, 13.6% for NVIDIA, empty for Oracle.
+  Evidence: `notebooks/Part6b_Economic_leverage_fixed.ipynb`, `outputs/part6b/`.
+- **B-25 · Part 6 run: economic leverage, first pass.** Ran cleanly but missed Oracle's lease commitments, which use different wording; replaced by B-26.
+  Evidence: `notebooks/Part6_Economic_leverage_and_WACC.ipynb`, `outputs/part6/`.
+- **B-24 · Part 5 run: taxonomy v1.1 and the daily stress monitor.**
+  Result: added Broadcom's ~$29B backstop of a customer's AI-rack leases, Core Scientific's leases to CoreWeave and Hut 8's River Bend lease value. On Oct 28, 13 of the 28 listed companies in the web were under stock-specific stress, including all 9 GPU clouds and hosts (46–75% below their one-year high) and Oracle (−51%). $502B of deals had a stressed obligor, against $24B in Q3 2025. Co-movement was above random baskets on every date since April 2025, highest in Aug–Oct 2026 (0.25–0.28). Private-credit managers −45% stock-specific since January 2025.
+  Evidence: `notebooks/Part5_Track_the_web_daily.ipynb`, `outputs/part5/`.
+- **B-16 · Part 4 run: financing-web taxonomy v1.**
+  Result: 46 entities, 38 deals, 114 links; all 28 listed companies are in ERM3. Leases signed but not yet commenced at Microsoft, Meta, Amazon and Alphabet: $414B at Dec 2025, $988B at the latest filings. Meta's data-center ventures: maximum exposure $68.4B, including $41.5B of residual value guarantees. OpenAI is the customer or end user on about $766B of contracts and leases. The Hyperion bonds appear in fund holdings reports of insurer-linked funds.
+  Evidence: `notebooks/Part4_Financing_web_taxonomy.ipynb`, `outputs/part4/` (`taxonomy_v1.xlsx`, `obsidian_vault.zip`, network chart).
+- **B-17 · Part 3 run: previous intern's workbook checked against SEC filings.**
+  Result: 4 rows verified, 13 filled from filings, 3 differ. Microsoft's finance leases are $66.6B, not $5.6B; Oracle's $43B is debt raised in FY2026, not debt outstanding. NVIDIA tags $108.5B of guarantee exposure; Alphabet's leases not yet commenced rose from $85.2B to $130.5B; Oracle guaranteed $3.3B of a landlord's borrowing.
+  Evidence: `notebooks/Part3_Workbook_vs_SEC_filings.ipynb`, `outputs/part3/workbook_verification.xlsx`.
+- **B-23 · Part 2b run: daily rebuild fixed.** All 14 steps passed.
+  Result: Berkshire rebuilt within 0.6 points a quarter of the API; SA LP misses by 22.7 points a quarter, all in the stock-specific layer (P-02). SA LP on the report-date clock +217% vs +115% for the ETF replica; on the filing-date clock +87% vs +80%. From Oct 1 to 28 the June book fell 15.3% against 6.1% for the ETF replica.
+  Evidence: `notebooks/Part2b_SA_LP_daily_rebuild_fixed.ipynb`, `outputs/part2b/`.
+- **B-13 · Part 2 run.**
+  Result: the API's 13F books are stock-only, and `mapped_share` is the stock book divided by the filing's total value (P-01). SA LP's options were over 25% of reported value in 5 of 7 quarters; at March 31, 2026, put notional was $8.46B against a $3.86B stock book (P-03). One step failed on an empty table for `KEEL#1` (P-09), fixed in 2b. Data-problems log v2 sent (P-01 to P-13).
+  Evidence: `notebooks/Part2_SA_LP_daily_rebuild_data_checks.ipynb`, `outputs/part2/`.
+- **B-14 · Abijit's answer on the taxonomy.** No taxonomy existed; he had only the workbook and the research PDF. The taxonomy was built from scratch (B-16).
+
 ## 2026-10-27
 
 - **B-12 · Repository set up** (private), with `backlog.md`, `ledger.md`, both notebooks and the Part 1 outputs.
