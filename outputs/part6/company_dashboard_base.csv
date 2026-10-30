@@ -1,0 +1,37 @@
+company,metric,reported,economic_adjusted,difference
+ORCL,Debt,$126.9B,$161.7B,+34.8B
+ORCL,Net debt,$89.8B,$124.6B,+34.8B
+ORCL,Debt / EBITDA,3.91x,4.98x,+1.07x
+ORCL,Interest coverage (EBIT / interest),4.52x,3.25x,-1.26x
+ORCL,Synthetic rating,A,A-,A -> A-
+ORCL,WACC,14.87%,14.78%,-9 bp
+META,Debt,$83.7B,$354.3B,+270.6B
+META,Net debt,$1.2B,$271.8B,+270.6B
+META,Debt / EBITDA,0.80x,3.40x,+2.59x
+META,Interest coverage (EBIT / interest),177.98x,6.57x,-171.41x
+META,Synthetic rating,AAA,AA,AAA -> AA
+META,WACC,12.14%,12.07%,-7 bp
+GOOGL,Debt,$129.8B,$244.4B,+114.5B
+GOOGL,Net debt,$-135.3B,$-20.7B,+114.5B
+GOOGL,Debt / EBITDA,0.70x,1.32x,+0.62x
+GOOGL,Interest coverage (EBIT / interest),487.50x,32.01x,-455.49x
+GOOGL,Synthetic rating,AAA,AAA,same
+GOOGL,WACC,10.91%,10.87%,-4 bp
+MSFT,Debt,$106.5B,$381.6B,+275.1B
+MSFT,Net debt,$41.9B,$317.1B,+275.1B
+MSFT,Debt / EBITDA,0.53x,1.89x,+1.37x
+MSFT,Interest coverage (EBIT / interest),55.60x,11.48x,-44.12x
+MSFT,Synthetic rating,AAA,AAA,same
+MSFT,WACC,9.73%,9.64%,-9 bp
+AMZN,Debt,$146.8B,$347.7B,+201.0B
+AMZN,Net debt,$23.8B,$224.8B,+201.0B
+AMZN,Debt / EBITDA,0.87x,2.06x,+1.19x
+AMZN,Interest coverage (EBIT / interest),31.21x,8.64x,-22.56x
+AMZN,Synthetic rating,AAA,AAA,same
+AMZN,WACC,11.73%,11.59%,-14 bp
+NVDA,Debt,$33.4B,$44.3B,+10.9B
+NVDA,Net debt,$10.9B,$21.8B,+10.9B
+NVDA,Debt / EBITDA,0.17x,0.22x,+0.05x
+NVDA,Interest coverage (EBIT / interest),774.82x,257.57x,-517.25x
+NVDA,Synthetic rating,AAA,AAA,same
+NVDA,WACC,13.99%,13.99%,-0 bp
