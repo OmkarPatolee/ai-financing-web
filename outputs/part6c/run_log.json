@@ -1,0 +1,56 @@
+[
+  {
+    "step":"SEC facts, filings and text",
+    "status":"OK",
+    "seconds":5.3,
+    "error":""
+  },
+  {
+    "step":"Filing extracts",
+    "status":"OK",
+    "seconds":0.9,
+    "error":""
+  },
+  {
+    "step":"Balance sheet and TTM earnings",
+    "status":"OK",
+    "seconds":3.7,
+    "error":""
+  },
+  {
+    "step":"Market inputs (RiskModels)",
+    "status":"OK",
+    "seconds":146.7,
+    "error":""
+  },
+  {
+    "step":"Economic leverage and WACC",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  },
+  {
+    "step":"Company dashboard",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Charts",
+    "status":"OK",
+    "seconds":2.5,
+    "error":""
+  },
+  {
+    "step":"Part 8 settings block",
+    "status":"OK",
+    "seconds":0.0,
+    "error":""
+  },
+  {
+    "step":"Excel output and findings",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  }
+]

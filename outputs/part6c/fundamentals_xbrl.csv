@@ -1,0 +1,7 @@
+company,balance_sheet_date,debt_bn,debt_source,finance_leases_bn,operating_leases_bn,cash_bn,lease_rate,lease_rate_source,operating_income_ttm_bn,da_ttm_bn,da_concept,ebitda_ttm_bn,interest_ttm_bn,tax_rate,ttm_basis
+ORCL,2026-08-31,117.712,LongTermNotesAndLoans,9.185,34.621,37.077,0.057,XBRL,23.057,9.428,Depreciation,32.485,5.104,0.21761658031088082,TTM to 2026-08-31
+META,2026-09-30,83.669,LongTermDebtNoncurrent + LongTermDebtCurrent,0.0,31.173,82.449,0.043,XBRL,79.38,24.92,DepreciationDepletionAndAmortization,104.3,0.446,0.1,TTM to 2026-09-30
+GOOGL,2026-09-30,126.118,LongTermDebtNoncurrent + LongTermDebtCurrent,3.705,20.508,265.098,0.04,XBRL,156.976,27.995,Depreciation,184.971,0.322,0.18058525154969632,TTM to 2026-09-30
+MSFT,2026-09-30,35.481,LongTermDebt,70.973,27.477,64.509,0.041,XBRL,163.191,38.3,Depreciation,201.491,2.935,0.19683420990393388,TTM to 2026-09-30
+AMZN,2026-09-30,181.267,LongTermDebt,14.495,100.288,114.226,0.04,XBRL,104.366,79.353,DepreciationDepletionAndAmortization,183.719,3.003,0.22326529440473114,TTM to 2026-09-30
+NVDA,2026-07-26,33.366,LongTermDebt,0.0,5.494,22.443,0.0469,XBRL,197.579,3.687,DepreciationDepletionAndAmortization,201.266,0.255,0.16045320205621064,TTM to 2026-07-26

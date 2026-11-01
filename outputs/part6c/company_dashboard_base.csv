@@ -1,0 +1,43 @@
+company,metric,reported,economic_adjusted,difference
+ORCL,Debt,$126.9B,$328.6B,+201.7B
+ORCL,Net debt,$89.8B,$291.5B,+201.7B
+ORCL,Debt / EBITDA,3.91x,10.12x,+6.21x
+ORCL,Interest coverage (EBIT / interest),4.52x,1.39x,-3.13x
+ORCL,Synthetic rating,A,B-,A -> B-
+ORCL,WACC,12.73%,13.80%,+107 bp
+ORCL,WACC if the market already prices the leases,12.73%,11.92%,-81 bp
+META,Debt,$83.7B,$354.3B,+270.6B
+META,Net debt,$1.2B,$271.8B,+270.6B
+META,Debt / EBITDA,0.80x,3.40x,+2.59x
+META,Interest coverage (EBIT / interest),177.98x,6.57x,-171.41x
+META,Synthetic rating,AAA,AA,AAA -> AA
+META,WACC,11.26%,11.02%,-24 bp
+META,WACC if the market already prices the leases,11.26%,10.28%,-98 bp
+GOOGL,Debt,$129.8B,$244.4B,+114.5B
+GOOGL,Net debt,$-135.3B,$-20.7B,+114.5B
+GOOGL,Debt / EBITDA,0.70x,1.32x,+0.62x
+GOOGL,Interest coverage (EBIT / interest),487.50x,32.01x,-455.49x
+GOOGL,Synthetic rating,AAA,AAA,same
+GOOGL,WACC,10.45%,10.40%,-5 bp
+GOOGL,WACC if the market already prices the leases,10.45%,10.25%,-20 bp
+MSFT,Debt,$106.5B,$381.6B,+275.1B
+MSFT,Net debt,$41.9B,$317.1B,+275.1B
+MSFT,Debt / EBITDA,0.53x,1.89x,+1.37x
+MSFT,Interest coverage (EBIT / interest),55.60x,11.48x,-44.12x
+MSFT,Synthetic rating,AAA,AAA,same
+MSFT,WACC,9.70%,9.60%,-10 bp
+MSFT,WACC if the market already prices the leases,9.70%,9.34%,-36 bp
+AMZN,Debt,$195.8B,$420.2B,+224.4B
+AMZN,Net debt,$81.5B,$306.0B,+224.4B
+AMZN,Debt / EBITDA,1.07x,2.29x,+1.22x
+AMZN,Interest coverage (EBIT / interest),34.75x,8.71x,-26.04x
+AMZN,Synthetic rating,AAA,AAA,same
+AMZN,WACC,10.86%,10.74%,-13 bp
+AMZN,WACC if the market already prices the leases,10.86%,10.37%,-50 bp
+NVDA,Debt,$33.4B,$74.5B,+41.1B
+NVDA,Net debt,$10.9B,$52.1B,+41.1B
+NVDA,Debt / EBITDA,0.17x,0.37x,+0.20x
+NVDA,Interest coverage (EBIT / interest),774.82x,90.46x,-684.36x
+NVDA,Synthetic rating,AAA,AAA,same
+NVDA,WACC,12.59%,12.57%,-2 bp
+NVDA,WACC if the market already prices the leases,12.59%,12.52%,-7 bp
