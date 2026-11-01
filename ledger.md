@@ -2,8 +2,39 @@
 
 Completed items, newest first. Each entry gives the date, what was done, the evidence and the result.
 
+## 2026-10-31
+
+- **B-39 · Part 8 v1.1 run** (data through Oct 29). All 8 steps passed. It is the first run with the Part 6c leverage panel.
+  Result:
+  - 41 of 69 companies under stock-specific stress, up from 39 on Oct 28. New since Oct 28: Alphabet (−10.4% stock-specific on Oct 29; 20-day z-score −2.3), Broadcom and Arm.
+  - 23 deals ($543.8B) have a stressed obligor, up from $502B; Alphabet's notes (D24) and Broadcom's backstop (D39) are among them.
+  - Last 20 days, stock-specific: bitcoin miners −31.9%, AI-contracted hosts −25.6%, GPU clouds −24.4%.
+  - AI co-movement 0.170, against at most 0.038 for random baskets.
+  - 13F books unchanged; the September 30 books are not filed yet.
+  Evidence: `notebooks/Part8_Daily_tracker.ipynb` (v1.1, executed); `daily/2026-10-29/` (`dashboard_2026-10-29.html`, `tracker_2026-10-29.json`).
+- **B-33 (first run) · Part 6c run: quarterly leverage refresh.** All 9 steps passed.
+  Result:
+  - Amazon's Q3 10-Q: leases not yet commenced $164.9B (Jun 30: $137.2B; Dec 31, 2025: $96.4B); reported debt $181.3B (Jun 30: $133.3B); Debt/EBITDA 1.1x reported vs 2.3x economic.
+  - NVIDIA's tables: $45B of leases not yet commenced ($25B own use, $20B for third parties), present value $30.2B; economic debt $74.5B; Debt/EBITDA 0.2x vs 0.4x. Its $36B of AI-cloud agreements are shown but counted as purchase commitments.
+  - Oracle, Meta, Microsoft and Alphabet are unchanged (no new filings); Oracle's WACC change is now +107 bp.
+  - Leases not yet commenced at the five large cloud companies total $1.30T.
+  Evidence: `notebooks/Part6c_Economic_leverage_refresh.ipynb`, `outputs/part6c/` (`part8_settings_block.py`).
+- **Part 8 v1.1.** The leverage panel and lease series were replaced with the Part 6c block (`LEVERAGE_ASOF = "2026-10-31"`); the dashboard and findings show the refresh date; the daily JSON has `leverage_panel` with `as_of`.
+  Evidence: `notebooks/Part8_Daily_tracker.ipynb` (run as B-39).
+- **B-36 (v2) · Findings report refreshed.** Part 6c figures, a refresh-schedule table and the runbook reference were added; it replaces the October 30 version.
+  Evidence: `reports/AI_Financing_Web_Findings_Report_2026-10-31.pdf`.
+- **Runbook updated** (`RUNBOOK.md`): refresh dates after the Oct 31 run, and a section for an AI agent working from the repository.
+
 ## 2026-10-30
 
+- **B-37 · Runbook written.** What to run and when (Part 8 weekly, 13F after each deadline, Part 6c quarterly), how to add deals and companies, known issues, open items, and a section for an AI agent working from the repository.
+  Evidence: `RUNBOOK.md`.
+- **B-32 · Memo on an AI value-chain layer for ERM3.** Recommends piloting a layer for five stages (hosts, GPU clouds, equipment, memory, power), not for GPUs or hyperscalers; reassigning clear misfits now; acceptance tests and decisions for Conrad (Q-11).
+  Evidence: `reports/Memo_AI_value_chain_layer_for_ERM3_2026-10-30.pdf`, `docs/memo_ai_layer.md`.
+- **B-33 (code) · Part 6c, the quarterly leverage refresh.** Reads NVIDIA's commitment tables ($25B own and $20B third-party leases not commenced, discounted on its own schedule; $36B AI-cloud agreements shown), and prints a ready-to-paste settings block for Part 8. Tested against NVIDIA's real table text; the first live run is B-33.
+  Evidence: `notebooks/Part6c_Economic_leverage_refresh.ipynb`.
+- **B-36 · Findings report for Conrad (17-page PDF).** Executive summary, sections on hidden leverage, guarantees, stress, the AI factor, SA LP, positioning, API issues, decisions and next steps; appendices with method notes and an evidence map.
+  Evidence: `reports/AI_Financing_Web_Findings_Report_2026-10-30.pdf`.
 - **B-28 · Part 8 run: the daily tracker, v1** (data through Oct 28). All 8 steps passed; 201 API calls.
   Result:
   - Taxonomy v1.2: 51 entities, 45 deals, 130 links. New: NVIDIA's $105B guarantee for an OpenAI affiliate's leases at SB Energy's PORTS campus (4.25 GW), its $36B of AI-cloud agreements, $20B of third-party data-center leases and $3.5B of AI-cloud guarantees, and AMD's $4.1B of lease guarantees. 31 of 45 deals are now confirmed in a party's own filing.

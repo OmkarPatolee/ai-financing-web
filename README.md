@@ -4,12 +4,16 @@ Internship project with Conrad Gann (Blue Water Macro). **Internal only: keep th
 
 ## What's here
 
-- `findings_summary.md`: the main results so far, with the numbers and the files behind them. Start here.
+- `RUNBOOK.md`: **start here to refresh or extend the analysis**: what to run, when, and what is open.
+- `reports/`: the findings report (October 31) and the AI-layer memo (PDF).
+- `docs/`: the AI-layer memo in markdown.
+- `findings_summary.md`: the main results so far, with the numbers and the files behind them.
 - `backlog.md`: open work items and open data questions, highest priority first.
 - `ledger.md`: completed items, newest first, each with its date, evidence and result.
 - `data_problems_v3.md`: API and data problems for Conrad, with evidence and a question for each.
 - `notebooks/`: one Colab notebook per part, saved after running. Each prints every output and error, so the saved notebook is the record of the run.
-- `outputs/`: charts, tables and files from each part (`outputs/part1/` to `outputs/part8/`).
+- `outputs/`: charts, tables and files from each part (`outputs/part1/` to `outputs/part8/`, plus `outputs/part6c/`).
+- `daily/<date>/`: the outputs of each later run of the daily tracker, by the last date of market data.
 
 ## Working rules
 
@@ -28,8 +32,9 @@ Internship project with Conrad Gann (Blue Water Macro). **Internal only: keep th
 | 4 | Financing-web taxonomy v1: deals, parties, roles, SEC evidence, lease and guarantee disclosures, ERM3 mapping, network chart, Obsidian vault | Run 2026-10-29 |
 | 5 | Taxonomy v1.1, daily stress monitor of the web, co-movement against random baskets, dependency on AI-lab spending | Run 2026-10-29 |
 | 6 and 6b | Reported vs economic leverage and WACC for Oracle, Meta, Alphabet, Microsoft, Amazon and NVIDIA (6b fixes Oracle's lease figure) | Run 2026-10-29 |
+| 6c | Quarterly leverage refresh: adds NVIDIA's commitment tables and prints the settings block for Part 8 | Run 2026-10-31 (picked up Amazon's Q3 10-Q); rerun quarterly (see `RUNBOOK.md`) |
 | 7 | AI value-chain stages as factors hidden in ERM3 residuals; SA LP by stage | Run 2026-10-29 |
-| 8 | Daily tracker: taxonomy v1.2, value-chain map v2, stage, stress and co-movement panels, 13F overlay, leverage panel, daily JSON and HTML dashboard | Run 2026-10-30 (data through 2026-10-28) |
+| 8 | Daily tracker: taxonomy v1.2, value-chain map v2, stage, stress and co-movement panels, 13F overlay, leverage panel, daily JSON and HTML dashboard | v1 run 2026-10-30 (data through 2026-10-28, outputs in `outputs/part8/`); v1.1 run 2026-10-31 (data through 2026-10-29, outputs in `daily/2026-10-29/`) |
 
 ## Running a notebook
 
@@ -43,5 +48,6 @@ Internship project with Conrad Gann (Blue Water Macro). **Internal only: keep th
 - Input: `outputs/part8/taxonomy_v1_2.xlsx`. Drag it into Colab's Files pane before Run all. The v1.2 additions are skipped if they are already there, so the same file can be used every day.
 - First run of a week: leave the settings as they are, about 200 API calls (about $1).
 - Other days: in cell 3 set `RUN_PLACEBO = False` and `FETCH_METADATA = False`, about 85 calls (about $0.45).
-- Outputs: `tracker_<date>.json` (the daily file), `dashboard_<date>.html` (opens in any browser), `tracker.xlsx`.
-- After each 10-Q season, refresh `LEVERAGE_PANEL` and `LNYC_SERIES` in cell 3 from a new run of Part 6b.
+- Outputs: `tracker_<date>.json` (the daily file), `dashboard_<date>.html` (download it and open it in a browser; GitHub shows only the source), `tracker.xlsx`.
+- After each 10-Q season, run Part 6c and paste the block it prints over `LEVERAGE_PANEL` and `LNYC_SERIES` in cell 3.
+- Save each run's whole outputs folder in `daily/<date>/` (the date in the file names), and the executed notebook in `notebooks/`.

@@ -4,17 +4,17 @@ Open items, highest priority first. When an item is done, cut it from here and p
 
 ## This week
 
-- [ ] **B-29 · Send `data_problems_v3.md` to Conrad before the call** (P-14 to P-18 are new since v2).
+- [ ] **B-29 · Send Conrad the findings report, the AI-layer memo and the repository link** before the call (`data_problems_v3.md` is in the repository).
 - [ ] **B-15 · Monday call, Nov 2**: walk through `findings_summary.md`, the Part 8 dashboard and the open questions below; get answers to Q-08 to Q-12.
   Done when: his answers are in the ledger and the items below are re-prioritised.
 
 ## Next
 
 - [ ] **B-30 · Q3 2026 13F refresh.** The Sep 30 books are due by Nov 14. Rerun Part 8 after Nov 16 to see which funds cut AI exposure before the October selloff, and add any filers Conrad wants tracked.
-- [ ] **B-31 · Daily run.** Agree with Conrad how the tracker runs every day: by hand in Colab, scheduled, or as the Dagster asset in B-20. Cost is about $0.45 a day with the placebo and metadata switched off. Keep one `tracker_<date>.json` per day in `daily/`.
-- [ ] **B-32 · Memo on an AI layer for ERM3** (from Part 7): the stage factors, the evidence against random baskets, the reclassification candidates and how ERM3 files each stage today. Depends on Q-11.
-- [ ] **B-33 · Refresh the leverage panel after the Q3 10-Qs** (NVIDIA in late November, Oracle in mid-December). Also read NVIDIA's commitment tables into Part 6b: $45B of leases not yet commenced and $36B of AI-cloud agreements are not yet counted.
-- [ ] **B-34 · Taxonomy gaps.** Sizes for D05, D07, D17, D19, D36 and D38; search phrases for the 9 deals without one; figures from the Ares newsletter (need the PDF from Conrad; the image is too low-resolution to read).
+- [ ] **B-31 · Daily run.** Default until Conrad decides: run Part 8 by hand every Monday before the call, daily in a selloff (`RUNBOOK.md`, section 3). Options for him: keep it manual, schedule it, or build the Dagster asset in B-20. About $0.45 a day with the placebo and metadata switched off. Keep one `tracker_<date>.json` and dashboard per run in `daily/<date>/`.
+- [ ] **B-33 · Next leverage refresh (Part 6c)**: around Dec 21, 2026 (after NVIDIA's and Oracle's 10-Qs), then Mar 22, Jun 21 and Sep 20, 2027. Paste the printed block into Part 8's cell 3 and set `LEVERAGE_ASOF`.
+- [ ] **B-38 · AI-layer pilot** (if Conrad approves the memo, Q-11): out-of-sample test of the five stage factors, hedge-error and variance reduction, SA LP attribution with the layer. About two weeks.
+- [ ] **B-34 · Taxonomy gaps.** 11 deals have no size (D05, D07, D12, D13, D17, D19, D27, D28, D32, D36, D38), so they count as $0 in the stressed-deal dollars and in the dependency totals. 14 deals are not confirmed in a party's own filing; the four bond deals (D22 to D25) are quick to confirm from 8-Ks. The Ares newsletter's 32 financings still need checking against the taxonomy (need the PDF from Conrad).
 - [ ] **B-18 · Reconcile the value-chain map** (14 stages, 69 companies in `outputs/part8/value_chain_map_v2.csv`) with the 11 classes in Conrad's project email.
 - [ ] **B-19 · Classify the ERM3 universe** with Part 7's method: stage, intensity and start date for every stock, each with its source and date. Start with the members of SMH, SOXX, IGV, IYG, RSPT and IYJ.
 

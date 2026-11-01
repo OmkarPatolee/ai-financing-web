@@ -1,21 +1,22 @@
-# Findings so far (October 30, 2026)
+# Findings so far (October 31, 2026)
 
-Internal. Data through October 28, 2026. Each finding names the notebook output it comes from; the ledger has the full history.
+Internal. Market data through October 28, 2026; filings through October 30, 2026 (leverage refreshed with Part 6c on October 31). Each finding names the notebook output it comes from; the ledger has the full history.
 
 ## 1. Most of the hidden leverage is signed leases that haven't started
 
-Leases signed but not yet commenced, read from the 10-Q and 10-K text, total about **$1.28 trillion** at five companies. For the four that report the same line, the total went from $414B at December 2025 to $988B at the latest filing.
+Leases signed but not yet commenced, read from the 10-Q and 10-K text, total about **$1.30 trillion** at five companies, plus $45B at NVIDIA. For the four that report on calendar quarters, the total went from $414B at December 2025 to $1,016B at September 30, 2026.
 
 | Company | Leases not yet commenced (latest) | Dec 2025 |
 |---|---|---|
 | Microsoft (Sep 30) | $364.6B | $155.1B |
 | Meta (Sep 30) | $355.7B | $103.8B |
 | Oracle (Aug 31) | $288.0B | $248.0B (Nov 30) |
-| Amazon (Jun 30) | $137.2B | $96.4B |
+| Amazon (Sep 30) | $164.9B | $96.4B |
 | Alphabet (Sep 30) | $130.5B | $58.5B |
+| NVIDIA (Jul 26) | $45.0B ($25B own use, $20B to be reassigned) | n/a |
 
-Treated as debt (present value, research-draft framework, base case), Debt/EBITDA rises from 3.9x to 10.1x at Oracle, 0.8x to 3.4x at Meta, 0.5x to 1.9x at Microsoft, 0.9x to 2.1x at Amazon and 0.7x to 1.3x at Alphabet. On a synthetic rating from interest coverage, Oracle falls from A to B− (CCC in the draft's severe case); Meta from AAA to AA; the others stay AAA. WACC moves only for Oracle (+104 bp); for the others the equity is so large that the change is under 25 bp.
-Evidence: `outputs/part6b/` (`company_dashboard_base.csv`, `economic_leverage_results.csv`, `pv_sensitivity.csv`).
+Treated as debt (present value, research-draft framework, base case), Debt/EBITDA rises from 3.9x to 10.1x at Oracle, 0.8x to 3.4x at Meta, 0.5x to 1.9x at Microsoft, 1.1x to 2.3x at Amazon, 0.7x to 1.3x at Alphabet and 0.2x to 0.4x at NVIDIA. On a synthetic rating from interest coverage, Oracle falls from A to B− (CCC in the draft's severe case); Meta from AAA to AA; the others stay AAA. WACC moves only for Oracle (+107 bp); for the others the equity is so large that the change is under 25 bp. Amazon's reported debt rose to $181.3B at September 30 from $133.3B at June 30.
+Evidence: `outputs/part6c/` (`company_dashboard_base.csv`, `economic_leverage_results.csv`, `pv_sensitivity.csv`).
 
 ## 2. Guarantees and backstops are growing fast, and they point back to OpenAI
 
@@ -25,12 +26,14 @@ Evidence: `outputs/part6b/` (`company_dashboard_base.csv`, `economic_leverage_re
 - **Broadcom** about $29B backstop of a customer's AI-rack leases; **AMD** $4.1B of lease guarantees; **Oracle** $3.3B guarantee of a landlord's borrowing.
 
 OpenAI is the customer or end user on about $766B of the contracts and leases in the taxonomy, before NVIDIA's guarantee. Oracle is the most exposed listed company: tenant on $56B of project loans, provider under a reported $300B OpenAI contract, market value about $416B.
-Evidence: `outputs/part6b/filing_extracts.csv`, `outputs/part8/taxonomy_v1_2.xlsx`, `outputs/part5/ai_lab_dependency.csv`.
+Evidence: `outputs/part6c/filing_extracts.csv`, `outputs/part8/taxonomy_v1_2.xlsx`, `outputs/part5/ai_lab_dependency.csv`.
 
 ## 3. The stress is in the borrowers that build, not in the large cloud companies
 
 On October 28, 39 of the 69 value-chain companies were under stock-specific stress. All 8 AI-contracted hosts and both GPU clouds are 46–78% below their one-year stock-specific high; over the last 20 trading days the GPU clouds lost 24% and the hosts 23% beyond what ERM3's factors explain. Of the large cloud companies only Oracle is stressed (−51%). Deals with a stressed obligor total **$502B**, up from under $35B in Q2 2025 and down from a peak of about $940B in early July 2026.
 Evidence: `outputs/part8/dashboard_2026-10-28.html`, `stressed_deals.csv`, `stress_history.csv`.
+
+Latest run (data through October 29): 41 of 69 companies stressed, now including Alphabet (−10.4% stock-specific on October 29), Broadcom and Arm; deals with a stressed obligor $543.8B. Evidence: `daily/2026-10-29/`.
 
 ## 4. ERM3's "stock-specific" returns hide a shared AI factor
 
