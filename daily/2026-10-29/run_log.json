@@ -1,0 +1,50 @@
+[
+  {
+    "step":"Taxonomy v1.2",
+    "status":"OK",
+    "seconds":0.2,
+    "error":""
+  },
+  {
+    "step":"Value-chain map v2",
+    "status":"OK",
+    "seconds":0.4,
+    "error":""
+  },
+  {
+    "step":"Daily ERM3 data",
+    "status":"OK",
+    "seconds":7.9,
+    "error":""
+  },
+  {
+    "step":"Stage panel and co-movement",
+    "status":"OK",
+    "seconds":7.8,
+    "error":""
+  },
+  {
+    "step":"Stress panel",
+    "status":"OK",
+    "seconds":0.1,
+    "error":""
+  },
+  {
+    "step":"13F overlay",
+    "status":"OK",
+    "seconds":39.2,
+    "error":""
+  },
+  {
+    "step":"Charts",
+    "status":"OK",
+    "seconds":6.0,
+    "error":""
+  },
+  {
+    "step":"Daily file, dashboard, Excel and findings",
+    "status":"OK",
+    "seconds":0.3,
+    "error":""
+  }
+]
