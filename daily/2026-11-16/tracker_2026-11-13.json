@@ -1,0 +1,926 @@
+{
+  "as_of": "2026-11-13",
+  "notebook": "part8 v1.1",
+  "thresholds": {
+    "z20": -2.0,
+    "drawdown": -0.3
+  },
+  "stages": [
+    {
+      "stage": "Bitcoin (control)",
+      "n": 2,
+      "is_ai_stage": false,
+      "return_1d": -0.01596,
+      "return_20d": -0.21545,
+      "z_20d": -1.30388,
+      "since_2025": -0.69894,
+      "drawdown_1y": -0.58615,
+      "strength_60d": 0.44881,
+      "placebo_p95": 0.11062
+    },
+    {
+      "stage": "GPU clouds",
+      "n": 2,
+      "is_ai_stage": true,
+      "return_1d": -0.04528,
+      "return_20d": -0.09194,
+      "z_20d": -0.38885,
+      "since_2025": 0.494,
+      "drawdown_1y": -0.62435,
+      "strength_60d": 0.6033,
+      "placebo_p95": 0.13279
+    },
+    {
+      "stage": "Servers",
+      "n": 3,
+      "is_ai_stage": true,
+      "return_1d": -0.00546,
+      "return_20d": -0.06499,
+      "z_20d": -0.47187,
+      "since_2025": 0.41658,
+      "drawdown_1y": -0.21194,
+      "strength_60d": 0.29627,
+      "placebo_p95": 0.15057
+    },
+    {
+      "stage": "AI-contracted hosts",
+      "n": 8,
+      "is_ai_stage": true,
+      "return_1d": -0.02671,
+      "return_20d": -0.04456,
+      "z_20d": -0.21674,
+      "since_2025": 0.35713,
+      "drawdown_1y": -0.61884,
+      "strength_60d": 0.7233,
+      "placebo_p95": 0.10268
+    },
+    {
+      "stage": "Memory and storage",
+      "n": 4,
+      "is_ai_stage": true,
+      "return_1d": 0.00427,
+      "return_20d": -0.03239,
+      "z_20d": -0.21663,
+      "since_2025": 5.53665,
+      "drawdown_1y": -0.40227,
+      "strength_60d": 0.52873,
+      "placebo_p95": 0.11433
+    },
+    {
+      "stage": "Hyperscalers",
+      "n": 5,
+      "is_ai_stage": true,
+      "return_1d": 0.00222,
+      "return_20d": -0.02064,
+      "z_20d": -0.49523,
+      "since_2025": 0.01141,
+      "drawdown_1y": -0.098,
+      "strength_60d": 0.02734,
+      "placebo_p95": 0.12911
+    },
+    {
+      "stage": "Foundry and equipment",
+      "n": 5,
+      "is_ai_stage": true,
+      "return_1d": 0.00902,
+      "return_20d": -0.0188,
+      "z_20d": -0.28483,
+      "since_2025": 0.28128,
+      "drawdown_1y": -0.22917,
+      "strength_60d": 0.54859,
+      "placebo_p95": 0.11128
+    },
+    {
+      "stage": "GPUs and custom chips",
+      "n": 5,
+      "is_ai_stage": true,
+      "return_1d": -0.01636,
+      "return_20d": -0.01766,
+      "z_20d": -0.27463,
+      "since_2025": 0.15313,
+      "drawdown_1y": -0.13655,
+      "strength_60d": 0.08511,
+      "placebo_p95": 0.10698
+    },
+    {
+      "stage": "Bitcoin miners",
+      "n": 5,
+      "is_ai_stage": false,
+      "return_1d": -0.02016,
+      "return_20d": -0.0116,
+      "z_20d": -0.06043,
+      "since_2025": -0.5853,
+      "drawdown_1y": -0.55627,
+      "strength_60d": 0.61336,
+      "placebo_p95": 0.12492
+    },
+    {
+      "stage": "Banks",
+      "n": 4,
+      "is_ai_stage": false,
+      "return_1d": 0.00351,
+      "return_20d": -0.00688,
+      "z_20d": -0.19234,
+      "since_2025": 0.22299,
+      "drawdown_1y": -0.09447,
+      "strength_60d": 0.18025,
+      "placebo_p95": 0.11304
+    },
+    {
+      "stage": "Power and cooling",
+      "n": 8,
+      "is_ai_stage": true,
+      "return_1d": -0.01716,
+      "return_20d": 0.0032,
+      "z_20d": 0.02989,
+      "since_2025": 0.74655,
+      "drawdown_1y": -0.18042,
+      "strength_60d": 0.42192,
+      "placebo_p95": 0.12686
+    },
+    {
+      "stage": "Networking and optics",
+      "n": 6,
+      "is_ai_stage": true,
+      "return_1d": -0.00814,
+      "return_20d": 0.01698,
+      "z_20d": 0.16602,
+      "since_2025": 0.77148,
+      "drawdown_1y": -0.30043,
+      "strength_60d": 0.21462,
+      "placebo_p95": 0.10518
+    },
+    {
+      "stage": "Other semis (control)",
+      "n": 5,
+      "is_ai_stage": false,
+      "return_1d": 0.00508,
+      "return_20d": 0.05545,
+      "z_20d": 0.67005,
+      "since_2025": 0.1484,
+      "drawdown_1y": -0.28213,
+      "strength_60d": 0.10394,
+      "placebo_p95": 0.12746
+    },
+    {
+      "stage": "Private credit and alts",
+      "n": 7,
+      "is_ai_stage": false,
+      "return_1d": 0.00056,
+      "return_20d": 0.08141,
+      "z_20d": 1.26188,
+      "since_2025": -0.4263,
+      "drawdown_1y": -0.21216,
+      "strength_60d": 0.42353,
+      "placebo_p95": 0.13322
+    }
+  ],
+  "stressed_companies": [
+    {
+      "symbol": "ORCL",
+      "stage": "Hyperscalers",
+      "resid_1d": -0.00166,
+      "resid_20d": 0.04085,
+      "z20": 0.25499,
+      "drawdown_1y": -0.48731,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "CRWV",
+      "stage": "GPU clouds",
+      "resid_1d": -0.02959,
+      "resid_20d": -0.0068,
+      "z20": -0.0226,
+      "drawdown_1y": -0.73567,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "NBIS",
+      "stage": "GPU clouds",
+      "resid_1d": -0.06097,
+      "resid_20d": -0.17689,
+      "z20": -0.634,
+      "drawdown_1y": -0.56418,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "IREN",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.04442,
+      "resid_20d": -0.27339,
+      "z20": -0.83655,
+      "drawdown_1y": -0.75008,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "CIFR",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.02382,
+      "resid_20d": -0.20393,
+      "z20": -0.51889,
+      "drawdown_1y": -0.75976,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "WULF",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.014,
+      "resid_20d": 0.15438,
+      "z20": 0.59083,
+      "drawdown_1y": -0.56635,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "HUT",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.04614,
+      "resid_20d": -0.08031,
+      "z20": -0.21129,
+      "drawdown_1y": -0.55673,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "CORZ",
+      "stage": "AI-contracted hosts",
+      "resid_1d": 0.03252,
+      "resid_20d": 0.18798,
+      "z20": 0.81637,
+      "drawdown_1y": -0.46312,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "APLD",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.02978,
+      "resid_20d": 0.006,
+      "z20": 0.02715,
+      "drawdown_1y": -0.76255,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "GLXY",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.03129,
+      "resid_20d": -0.06052,
+      "z20": -0.17716,
+      "drawdown_1y": -0.58612,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "WYFI",
+      "stage": "AI-contracted hosts",
+      "resid_1d": -0.05678,
+      "resid_20d": -0.07483,
+      "z20": -0.24273,
+      "drawdown_1y": -0.78601,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "MARA",
+      "stage": "Bitcoin miners",
+      "resid_1d": -0.01295,
+      "resid_20d": -0.02597,
+      "z20": -0.10942,
+      "drawdown_1y": -0.56625,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "CLSK",
+      "stage": "Bitcoin miners",
+      "resid_1d": -0.008,
+      "resid_20d": -0.15808,
+      "z20": -0.56825,
+      "drawdown_1y": -0.64936,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "RIOT",
+      "stage": "Bitcoin miners",
+      "resid_1d": 0.00279,
+      "resid_20d": 0.38112,
+      "z20": 1.41062,
+      "drawdown_1y": -0.40764,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "BTDR",
+      "stage": "Bitcoin miners",
+      "resid_1d": -0.06247,
+      "resid_20d": -0.1963,
+      "z20": -0.72459,
+      "drawdown_1y": -0.68449,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "HIVE",
+      "stage": "Bitcoin miners",
+      "resid_1d": null,
+      "resid_20d": 0.0,
+      "z20": 0.0,
+      "drawdown_1y": -0.70482,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "NVDA",
+      "stage": "GPUs and custom chips",
+      "resid_1d": -0.00118,
+      "resid_20d": -0.19395,
+      "z20": -1.65982,
+      "drawdown_1y": -0.35248,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "AVGO",
+      "stage": "GPUs and custom chips",
+      "resid_1d": -0.02535,
+      "resid_20d": 0.14544,
+      "z20": 1.33649,
+      "drawdown_1y": -0.33237,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "MRVL",
+      "stage": "GPUs and custom chips",
+      "resid_1d": -0.00202,
+      "resid_20d": -0.18283,
+      "z20": -1.20615,
+      "drawdown_1y": -0.31562,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "ARM",
+      "stage": "GPUs and custom chips",
+      "resid_1d": -0.00696,
+      "resid_20d": -0.01592,
+      "z20": -0.11886,
+      "drawdown_1y": -0.44753,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "AMAT",
+      "stage": "Foundry and equipment",
+      "resid_1d": 0.00776,
+      "resid_20d": -0.0172,
+      "z20": -0.20341,
+      "drawdown_1y": -0.31672,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "LRCX",
+      "stage": "Foundry and equipment",
+      "resid_1d": 0.00656,
+      "resid_20d": -0.05341,
+      "z20": -0.56597,
+      "drawdown_1y": -0.32403,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "KLAC",
+      "stage": "Foundry and equipment",
+      "resid_1d": 0.00193,
+      "resid_20d": -0.01612,
+      "z20": -0.17096,
+      "drawdown_1y": -0.33017,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "SNDK",
+      "stage": "Memory and storage",
+      "resid_1d": -0.00559,
+      "resid_20d": -0.16659,
+      "z20": -1.0761,
+      "drawdown_1y": -0.52949,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "WDC",
+      "stage": "Memory and storage",
+      "resid_1d": -0.00841,
+      "resid_20d": 0.0414,
+      "z20": 0.30151,
+      "drawdown_1y": -0.5379,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "STX",
+      "stage": "Memory and storage",
+      "resid_1d": 0.00997,
+      "resid_20d": -0.0392,
+      "z20": -0.27673,
+      "drawdown_1y": -0.44265,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "CIEN",
+      "stage": "Networking and optics",
+      "resid_1d": -0.00218,
+      "resid_20d": -0.0159,
+      "z20": -0.1045,
+      "drawdown_1y": -0.46061,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "COHR",
+      "stage": "Networking and optics",
+      "resid_1d": -0.00672,
+      "resid_20d": 0.17195,
+      "z20": 0.90128,
+      "drawdown_1y": -0.44106,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "LITE",
+      "stage": "Networking and optics",
+      "resid_1d": 0.00179,
+      "resid_20d": -0.13368,
+      "z20": -0.77482,
+      "drawdown_1y": -0.41832,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "CRDO",
+      "stage": "Networking and optics",
+      "resid_1d": -0.00957,
+      "resid_20d": -0.05535,
+      "z20": -0.3308,
+      "drawdown_1y": -0.48896,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "LUMN",
+      "stage": "Networking and optics",
+      "resid_1d": -0.01038,
+      "resid_20d": -0.08955,
+      "z20": -0.42417,
+      "drawdown_1y": -0.64408,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "DELL",
+      "stage": "Servers",
+      "resid_1d": -0.03743,
+      "resid_20d": -0.1336,
+      "z20": -0.84719,
+      "drawdown_1y": -0.31843,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "SMCI",
+      "stage": "Servers",
+      "resid_1d": 0.03085,
+      "resid_20d": -0.03004,
+      "z20": -0.14032,
+      "drawdown_1y": -0.44418,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "VRT",
+      "stage": "Power and cooling",
+      "resid_1d": -0.01138,
+      "resid_20d": 0.07635,
+      "z20": 0.38509,
+      "drawdown_1y": -0.34015,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "BE",
+      "stage": "Power and cooling",
+      "resid_1d": -0.02377,
+      "resid_20d": -0.0449,
+      "z20": -0.22641,
+      "drawdown_1y": -0.34637,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "BW",
+      "stage": "Power and cooling",
+      "resid_1d": -0.04716,
+      "resid_20d": 0.02081,
+      "z20": 0.0716,
+      "drawdown_1y": -0.79354,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "STM",
+      "stage": "Other semis (control)",
+      "resid_1d": 0.0334,
+      "resid_20d": 0.12679,
+      "z20": 1.3695,
+      "drawdown_1y": -0.30175,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "INTC",
+      "stage": "Other semis (control)",
+      "resid_1d": 0.01577,
+      "resid_20d": -0.20081,
+      "z20": -1.03879,
+      "drawdown_1y": -0.43282,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "ON",
+      "stage": "Other semis (control)",
+      "resid_1d": -0.01087,
+      "resid_20d": 0.07696,
+      "z20": 0.76965,
+      "drawdown_1y": -0.38478,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "VSH",
+      "stage": "Other semis (control)",
+      "resid_1d": -0.00054,
+      "resid_20d": 0.12462,
+      "z20": 0.81756,
+      "drawdown_1y": -0.47744,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "MSTR",
+      "stage": "Bitcoin (control)",
+      "resid_1d": -0.01608,
+      "resid_20d": -0.15232,
+      "z20": -0.81575,
+      "drawdown_1y": -0.61212,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "COIN",
+      "stage": "Bitcoin (control)",
+      "resid_1d": -0.01585,
+      "resid_20d": -0.27773,
+      "z20": -2.07357,
+      "drawdown_1y": -0.59824,
+      "stressed": true,
+      "in_financing_web": false
+    },
+    {
+      "symbol": "OWL",
+      "stage": "Private credit and alts",
+      "resid_1d": -0.00607,
+      "resid_20d": 0.07049,
+      "z20": 0.61465,
+      "drawdown_1y": -0.388,
+      "stressed": true,
+      "in_financing_web": true
+    },
+    {
+      "symbol": "KKR",
+      "stage": "Private credit and alts",
+      "resid_1d": -0.00096,
+      "resid_20d": 0.0751,
+      "z20": 1.09695,
+      "drawdown_1y": -0.33581,
+      "stressed": true,
+      "in_financing_web": true
+    }
+  ],
+  "stressed_deals": [
+    {
+      "deal_id": "D29",
+      "name": "Oracle compute contract with OpenAI (reported)",
+      "size_bn": 300.0,
+      "stressed_obligors": "ORCL"
+    },
+    {
+      "deal_id": "D41",
+      "name": "NVIDIA guarantee for OpenAI's leases at SB Energy's PORTS campus (4.25 GW)",
+      "size_bn": 105.0,
+      "stressed_obligors": "NVDA"
+    },
+    {
+      "deal_id": "D03",
+      "name": "Vantage data-center loans for Oracle (Texas, Wisconsin)",
+      "size_bn": 38.0,
+      "stressed_obligors": "ORCL"
+    },
+    {
+      "deal_id": "D42",
+      "name": "NVIDIA AI-cloud agreements (capacity bought from AI clouds, revenue share)",
+      "size_bn": 36.0,
+      "stressed_obligors": "NVDA"
+    },
+    {
+      "deal_id": "D39",
+      "name": "Broadcom backstop of a customer's AI-rack leases",
+      "size_bn": 29.0,
+      "stressed_obligors": "AVGO"
+    },
+    {
+      "deal_id": "D14",
+      "name": "CoreWeave contracts with OpenAI",
+      "size_bn": 22.4,
+      "stressed_obligors": "CRWV"
+    },
+    {
+      "deal_id": "D43",
+      "name": "NVIDIA data-center leases for third parties (to be reassigned)",
+      "size_bn": 20.0,
+      "stressed_obligors": "NVDA"
+    },
+    {
+      "deal_id": "D04",
+      "name": "Project Jupiter loans (Dona Ana County, New Mexico)",
+      "size_bn": 18.0,
+      "stressed_obligors": "ORCL"
+    },
+    {
+      "deal_id": "D23",
+      "name": "Oracle senior notes",
+      "size_bn": 18.0,
+      "stressed_obligors": "ORCL"
+    },
+    {
+      "deal_id": "D11",
+      "name": "Nebius GPU capacity agreement with Microsoft",
+      "size_bn": 17.4,
+      "stressed_obligors": "NBIS"
+    },
+    {
+      "deal_id": "D17",
+      "name": "CoreWeave GPU-backed delayed-draw facilities, 2023-2025 (capacity)",
+      "size_bn": 15.5,
+      "stressed_obligors": "CRWV"
+    },
+    {
+      "deal_id": "D15",
+      "name": "CoreWeave contract with Meta",
+      "size_bn": 14.2,
+      "stressed_obligors": "CRWV"
+    },
+    {
+      "deal_id": "D46",
+      "name": "CoreWeave GPU-backed financings, 2026 ($8.5B investment-grade, DDTL 5.0 $3.1B, DDTL 5.5 $2.6B)",
+      "size_bn": 14.2,
+      "stressed_obligors": "CRWV"
+    },
+    {
+      "deal_id": "D19",
+      "name": "Applied Digital Polaris Forge 1 leases to CoreWeave",
+      "size_bn": 11.0,
+      "stressed_obligors": "APLD, CRWV"
+    },
+    {
+      "deal_id": "D10",
+      "name": "IREN GPU cloud contract with Microsoft",
+      "size_bn": 9.7,
+      "stressed_obligors": "IREN"
+    },
+    {
+      "deal_id": "D05",
+      "name": "Stargate Abilene construction loans",
+      "size_bn": 9.6,
+      "stressed_obligors": "ORCL"
+    },
+    {
+      "deal_id": "D40",
+      "name": "Core Scientific data-center leases to CoreWeave",
+      "size_bn": 8.17,
+      "stressed_obligors": "CORZ, CRWV"
+    },
+    {
+      "deal_id": "D09",
+      "name": "Hut 8 River Bend lease (Fluidstack, Anthropic)",
+      "size_bn": 7.0,
+      "stressed_obligors": "HUT"
+    },
+    {
+      "deal_id": "D16",
+      "name": "NVIDIA capacity agreement with CoreWeave",
+      "size_bn": 6.3,
+      "stressed_obligors": "CRWV, NVDA"
+    },
+    {
+      "deal_id": "D08",
+      "name": "Cipher Mining lease to AWS",
+      "size_bn": 5.5,
+      "stressed_obligors": "CIFR"
+    },
+    {
+      "deal_id": "D18",
+      "name": "CoreWeave senior notes",
+      "size_bn": 3.75,
+      "stressed_obligors": "CRWV"
+    },
+    {
+      "deal_id": "D44",
+      "name": "NVIDIA land, power and shell guarantees for AI clouds",
+      "size_bn": 3.5,
+      "stressed_obligors": "NVDA"
+    },
+    {
+      "deal_id": "D06",
+      "name": "TeraWulf Lake Mariner senior secured notes",
+      "size_bn": 3.2,
+      "stressed_obligors": "WULF"
+    },
+    {
+      "deal_id": "D07",
+      "name": "Cipher Mining Barber Lake lease to Fluidstack (Google backstop)",
+      "size_bn": 3.0,
+      "stressed_obligors": "CIFR"
+    },
+    {
+      "deal_id": "D20",
+      "name": "Galaxy Helios project financing (CoreWeave lease)",
+      "size_bn": 1.4,
+      "stressed_obligors": "CRWV, GLXY"
+    },
+    {
+      "deal_id": "D38",
+      "name": "NVIDIA compute-financing platforms with six asset managers",
+      "size_bn": null,
+      "stressed_obligors": "NVDA"
+    }
+  ],
+  "stressed_deal_usd_bn": 719.82,
+  "ai_co_movement": {
+    "ai_avg_corr": 0.2142,
+    "placebo_p05": 0.0091,
+    "placebo_p95": 0.01364
+  },
+  "positioning_13f": {
+    "Altimeter Capital Management, LP": {
+      "Foundry and equipment": 0.12383,
+      "GPU clouds": 0.06151,
+      "GPUs and custom chips": 0.25085,
+      "Hyperscalers": 0.19095,
+      "Memory and storage": 0.0246,
+      "Not in map": 0.34826
+    },
+    "COATUE MANAGEMENT LLC": {
+      "AI-contracted hosts": 0.02307,
+      "Foundry and equipment": 0.24642,
+      "GPUs and custom chips": 0.07148,
+      "Hyperscalers": 0.15208,
+      "Memory and storage": 0.07459,
+      "Not in map": 0.30665,
+      "Other semis (control)": 0.0347,
+      "Power and cooling": 0.09102
+    },
+    "D1 Capital Partners L.P.": {
+      "GPU clouds": 0.0018,
+      "Hyperscalers": 0.02198,
+      "Memory and storage": 0.00084,
+      "Not in map": 0.96795,
+      "Other semis (control)": 0.00348,
+      "Private credit and alts": 0.00395
+    },
+    "Situational Awareness Lp": {
+      "AI-contracted hosts": 0.08112,
+      "Bitcoin miners": 0.03642,
+      "Foundry and equipment": 0.06272,
+      "GPU clouds": 0.09804,
+      "Memory and storage": 0.55766,
+      "Not in map": 0.03398,
+      "Other semis (control)": 0.02997,
+      "Power and cooling": 0.10007
+    },
+    "TIGER GLOBAL MANAGEMENT LLC": {
+      "AI-contracted hosts": 0.0032,
+      "Foundry and equipment": 0.20357,
+      "GPUs and custom chips": 0.13741,
+      "Hyperscalers": 0.28433,
+      "Memory and storage": 0.01147,
+      "Not in map": 0.28276,
+      "Other semis (control)": 0.02476,
+      "Power and cooling": 0.03907,
+      "Private credit and alts": 0.01343
+    },
+    "Whale Rock Capital Management LLC": {
+      "Foundry and equipment": 0.04845,
+      "GPUs and custom chips": 0.07828,
+      "Hyperscalers": 0.13621,
+      "Memory and storage": 0.14094,
+      "Networking and optics": 0.0387,
+      "Not in map": 0.51543,
+      "Other semis (control)": 0.00291,
+      "Power and cooling": 0.03908
+    }
+  },
+  "leverage_panel": {
+    "as_of": "2026-10-31",
+    "rows": [
+      {
+        "company": "ORCL",
+        "debt_reported_bn": 126.9,
+        "debt_economic_bn": 328.6,
+        "debt_ebitda_reported": 3.91,
+        "debt_ebitda_economic": 10.12,
+        "ebit_interest_reported": 4.52,
+        "ebit_interest_economic": 1.39,
+        "rating_reported": "A",
+        "rating_economic": "B-",
+        "rating_severe": "CCC",
+        "wacc_change_bp": 107
+      },
+      {
+        "company": "META",
+        "debt_reported_bn": 83.7,
+        "debt_economic_bn": 354.3,
+        "debt_ebitda_reported": 0.8,
+        "debt_ebitda_economic": 3.4,
+        "ebit_interest_reported": 177.98,
+        "ebit_interest_economic": 6.57,
+        "rating_reported": "AAA",
+        "rating_economic": "AA",
+        "rating_severe": "A-",
+        "wacc_change_bp": -24
+      },
+      {
+        "company": "MSFT",
+        "debt_reported_bn": 106.5,
+        "debt_economic_bn": 381.6,
+        "debt_ebitda_reported": 0.53,
+        "debt_ebitda_economic": 1.89,
+        "ebit_interest_reported": 55.6,
+        "ebit_interest_economic": 11.48,
+        "rating_reported": "AAA",
+        "rating_economic": "AAA",
+        "rating_severe": "AA",
+        "wacc_change_bp": -10
+      },
+      {
+        "company": "AMZN",
+        "debt_reported_bn": 195.8,
+        "debt_economic_bn": 420.2,
+        "debt_ebitda_reported": 1.07,
+        "debt_ebitda_economic": 2.29,
+        "ebit_interest_reported": 34.75,
+        "ebit_interest_economic": 8.71,
+        "rating_reported": "AAA",
+        "rating_economic": "AAA",
+        "rating_severe": "A",
+        "wacc_change_bp": -13
+      },
+      {
+        "company": "GOOGL",
+        "debt_reported_bn": 129.8,
+        "debt_economic_bn": 244.4,
+        "debt_ebitda_reported": 0.7,
+        "debt_ebitda_economic": 1.32,
+        "ebit_interest_reported": 487.5,
+        "ebit_interest_economic": 32.01,
+        "rating_reported": "AAA",
+        "rating_economic": "AAA",
+        "rating_severe": "AAA",
+        "wacc_change_bp": -5
+      },
+      {
+        "company": "NVDA",
+        "debt_reported_bn": 33.4,
+        "debt_economic_bn": 74.5,
+        "debt_ebitda_reported": 0.17,
+        "debt_ebitda_economic": 0.37,
+        "ebit_interest_reported": 774.82,
+        "ebit_interest_economic": 90.46,
+        "rating_reported": "AAA",
+        "rating_economic": "AAA",
+        "rating_severe": "AAA",
+        "wacc_change_bp": -2
+      }
+    ]
+  }
+}

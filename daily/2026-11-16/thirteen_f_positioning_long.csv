@@ -1,0 +1,87 @@
+filer,book,report_date,stage,weight
+Situational Awareness Lp,latest,2026-06-30,AI-contracted hosts,0.08112004032338865
+Situational Awareness Lp,latest,2026-06-30,Bitcoin miners,0.03642448210948789
+Situational Awareness Lp,latest,2026-06-30,Foundry and equipment,0.06272484730849592
+Situational Awareness Lp,latest,2026-06-30,GPU clouds,0.09804186865326737
+Situational Awareness Lp,latest,2026-06-30,Memory and storage,0.5576646511386787
+Situational Awareness Lp,latest,2026-06-30,Not in map,0.03398481799892916
+Situational Awareness Lp,latest,2026-06-30,Other semis (control),0.029972266940975892
+Situational Awareness Lp,latest,2026-06-30,Power and cooling,0.10006702552677615
+Situational Awareness Lp,prior,2026-03-31,AI-contracted hosts,0.29333531272446084
+Situational Awareness Lp,prior,2026-03-31,Bitcoin miners,0.07335277367594416
+Situational Awareness Lp,prior,2026-03-31,Foundry and equipment,0.0035524039262375875
+Situational Awareness Lp,prior,2026-03-31,GPU clouds,0.14421844694392308
+Situational Awareness Lp,prior,2026-03-31,GPUs and custom chips,0.005359641960447764
+Situational Awareness Lp,prior,2026-03-31,Memory and storage,0.18938590452051754
+Situational Awareness Lp,prior,2026-03-31,Not in map,0.03922437518933175
+Situational Awareness Lp,prior,2026-03-31,Other semis (control),0.0023158636033216934
+Situational Awareness Lp,prior,2026-03-31,Power and cooling,0.24925527745581535
+COATUE MANAGEMENT LLC,latest,2026-06-30,AI-contracted hosts,0.023065004010219797
+COATUE MANAGEMENT LLC,latest,2026-06-30,Foundry and equipment,0.24642026984407353
+COATUE MANAGEMENT LLC,latest,2026-06-30,GPUs and custom chips,0.07148125434255069
+COATUE MANAGEMENT LLC,latest,2026-06-30,Hyperscalers,0.15208104243945483
+COATUE MANAGEMENT LLC,latest,2026-06-30,Memory and storage,0.07458862775616339
+COATUE MANAGEMENT LLC,latest,2026-06-30,Not in map,0.30664571417273134
+COATUE MANAGEMENT LLC,latest,2026-06-30,Other semis (control),0.0346980243736424
+COATUE MANAGEMENT LLC,latest,2026-06-30,Power and cooling,0.09102006306116397
+COATUE MANAGEMENT LLC,prior,2026-03-31,Foundry and equipment,0.2661562583089106
+COATUE MANAGEMENT LLC,prior,2026-03-31,GPUs and custom chips,0.09664351613368419
+COATUE MANAGEMENT LLC,prior,2026-03-31,Hyperscalers,0.19754271882667002
+COATUE MANAGEMENT LLC,prior,2026-03-31,Memory and storage,0.0019295485308418853
+COATUE MANAGEMENT LLC,prior,2026-03-31,Not in map,0.3074461262484282
+COATUE MANAGEMENT LLC,prior,2026-03-31,Power and cooling,0.13028183195146517
+"Altimeter Capital Management, LP",latest,2026-06-30,Foundry and equipment,0.12383229412365487
+"Altimeter Capital Management, LP",latest,2026-06-30,GPU clouds,0.06150513785434354
+"Altimeter Capital Management, LP",latest,2026-06-30,GPUs and custom chips,0.25084844494620634
+"Altimeter Capital Management, LP",latest,2026-06-30,Hyperscalers,0.19094570633536595
+"Altimeter Capital Management, LP",latest,2026-06-30,Memory and storage,0.024603743966410088
+"Altimeter Capital Management, LP",latest,2026-06-30,Not in map,0.34826467277401923
+"Altimeter Capital Management, LP",prior,2026-03-31,Foundry and equipment,0.08098400347640232
+"Altimeter Capital Management, LP",prior,2026-03-31,GPU clouds,0.061158415128915795
+"Altimeter Capital Management, LP",prior,2026-03-31,GPUs and custom chips,0.3348788971610681
+"Altimeter Capital Management, LP",prior,2026-03-31,Hyperscalers,0.3493440670808181
+"Altimeter Capital Management, LP",prior,2026-03-31,Not in map,0.17363461715279568
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,AI-contracted hosts,0.0031953385210138955
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Foundry and equipment,0.20357137301984174
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,GPUs and custom chips,0.13741068093429626
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Hyperscalers,0.2843287038905365
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Memory and storage,0.011472236134388292
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Not in map,0.28275637728362757
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Other semis (control),0.02476087633243118
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Power and cooling,0.03907026405869184
+TIGER GLOBAL MANAGEMENT LLC,latest,2026-06-30,Private credit and alts,0.013434149825172695
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Foundry and equipment,0.14368188114361172
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,GPUs and custom chips,0.14035258399907935
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Hyperscalers,0.34301561447835555
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Networking and optics,0.0042108406757021336
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Not in map,0.3122988281269152
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Other semis (control),0.0031674448293928263
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Power and cooling,0.03720063333982635
+TIGER GLOBAL MANAGEMENT LLC,prior,2026-03-31,Private credit and alts,0.016072173407117113
+Whale Rock Capital Management LLC,latest,2026-06-30,Foundry and equipment,0.048451803305044755
+Whale Rock Capital Management LLC,latest,2026-06-30,GPUs and custom chips,0.07827572658531436
+Whale Rock Capital Management LLC,latest,2026-06-30,Hyperscalers,0.13620611770039232
+Whale Rock Capital Management LLC,latest,2026-06-30,Memory and storage,0.1409447727328847
+Whale Rock Capital Management LLC,latest,2026-06-30,Networking and optics,0.03869972691595457
+Whale Rock Capital Management LLC,latest,2026-06-30,Not in map,0.515425161965946
+Whale Rock Capital Management LLC,latest,2026-06-30,Other semis (control),0.0029134012885504877
+Whale Rock Capital Management LLC,latest,2026-06-30,Power and cooling,0.03908328950591283
+Whale Rock Capital Management LLC,prior,2026-03-31,Foundry and equipment,0.062202849519023606
+Whale Rock Capital Management LLC,prior,2026-03-31,GPUs and custom chips,0.0635784598980806
+Whale Rock Capital Management LLC,prior,2026-03-31,Hyperscalers,0.1886310619896992
+Whale Rock Capital Management LLC,prior,2026-03-31,Memory and storage,0.08000920577208327
+Whale Rock Capital Management LLC,prior,2026-03-31,Networking and optics,0.0415964373655838
+Whale Rock Capital Management LLC,prior,2026-03-31,Not in map,0.5350406476822562
+Whale Rock Capital Management LLC,prior,2026-03-31,Power and cooling,0.028941337773273255
+D1 Capital Partners L.P.,latest,2026-06-30,GPU clouds,0.0018025519003884234
+D1 Capital Partners L.P.,latest,2026-06-30,Hyperscalers,0.021976808756543145
+D1 Capital Partners L.P.,latest,2026-06-30,Memory and storage,0.0008373988402683675
+D1 Capital Partners L.P.,latest,2026-06-30,Not in map,0.9679494593785823
+D1 Capital Partners L.P.,latest,2026-06-30,Other semis (control),0.0034825988523873755
+D1 Capital Partners L.P.,latest,2026-06-30,Private credit and alts,0.003951182271830264
+D1 Capital Partners L.P.,prior,2026-03-31,Foundry and equipment,0.010686002784181648
+D1 Capital Partners L.P.,prior,2026-03-31,GPUs and custom chips,0.05140199062649106
+D1 Capital Partners L.P.,prior,2026-03-31,Hyperscalers,0.04551821605723784
+D1 Capital Partners L.P.,prior,2026-03-31,Not in map,0.8505992145004369
+D1 Capital Partners L.P.,prior,2026-03-31,Other semis (control),0.03029809889499894
+D1 Capital Partners L.P.,prior,2026-03-31,Private credit and alts,0.011496477136653466
